@@ -1,0 +1,20 @@
+{
+  "folders": [
+    {
+      "name": "WinterTriage AI",
+      "path": "."
+    },
+    {
+      "name": "Backend (FastAPI + ML)",
+      "path": "backend"
+    },
+    {
+      "name": "Frontend (React + Vite)",
+      "path": "frontend"
+    }
+  ],
+  "settings": {
+    "eslint.workingDirectories": ["./frontend"],
+    "python.analysis.extraPaths": ["./backend"]
+  }
+}
